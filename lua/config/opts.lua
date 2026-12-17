@@ -64,9 +64,12 @@ vim.opt.splitbelow = true
 -- Save undo history
 vim.opt.undofile = true
 
--- Rounded window corners
+-- Rounded window borders
 vim.opt.winborder = 'rounded'
 
 -- Disable backups to avoid confusing LSPs
 vim.opt.backup = false
 vim.opt.writebackup = false
+
+-- Disable auto comments
+vim.opt.formatoptions:remove({ 'r', 'o' })
