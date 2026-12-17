@@ -60,17 +60,6 @@ vim.api.nvim_create_autocmd('BufWritePre', {
   end,
 })
 
-<<<<<<< HEAD
-vim.api.nvim_create_autocmd('LspAttach', {
-  callback = function(ev)
-    local client = vim.lsp.get_client_by_id(ev.data.client_id)
-    if client:supports_method 'textDocument/completion' then
-      -- vim.opt.completeopt = { 'menu', 'menuone', 'noinsert', 'fuzzy', 'popup' }
-      -- vim.lsp.completion.enable(true, client.id, ev.buf, { autotrigger = true })
-    end
-  end,
-})
-=======
 -- vim.api.nvim_create_autocmd('LspAttach', {
 --   callback = function(ev)
 --     local client = vim.lsp.get_client_by_id(ev.data.client_id)
@@ -80,7 +69,6 @@ vim.api.nvim_create_autocmd('LspAttach', {
 --     end
 --   end,
 -- })
->>>>>>> 7c69c2879abbd6e71330cec17321d82926f78a91
 
 vim.diagnostic.config {
   virtual_text = true,
