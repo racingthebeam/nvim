@@ -6,11 +6,11 @@ local is_mac = (vim.loop.os_uname().sysname == "Darwin")
 
 local function launch_terminal_i3(dir, cmd)
   local exec =
-      "exec alacritty --class floating_term -o 'window.dimensions.columns=150' -o 'window.dimensions.lines=35' --working-directory '" ..
+      "exec kitty --class floating_term -o 'initial_window_width=150c' -o 'initial_window_height=35c' -d '" ..
       dir .. "'"
 
   if cmd then
-    exec = exec .. " -e '" .. cmd .. "'"
+    exec = exec .. "'" .. cmd .. "'"
   end
 
   vim.fn.system({ "i3-msg", exec })
